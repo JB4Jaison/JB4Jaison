@@ -1,5 +1,8 @@
-## Hi there 👋
+## Hi there I'm Jaison👋
 
+Thank you for visiting this page!
+
+Check out my [Github website](https://jb4jaison.github.io/) for more in-depth info
 <!--
 **JB4Jaison/JB4Jaison** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
